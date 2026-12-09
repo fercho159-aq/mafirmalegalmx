@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITIO = 'https://mafirmalegalmx.vercel.app';
+const SITIO = 'https://mafirmalegalmx.com';
 const GTM = 'GTM-PZKW9NPG';
 const WHATSAPP = '5215561136707';
 const HOY = process.env.HOY || new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Mexico_City' }).format(new Date());

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mafirmalegalmx.vercel.app/sitemap.xml
+Sitemap: https://mafirmalegalmx.com/sitemap.xml
