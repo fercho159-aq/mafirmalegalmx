@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mafirmalegalmx.vercel.app/sitemap.xml
